@@ -1,0 +1,65 @@
+complaint_id,raw,valid_strict,valid_after_fence_strip
+7869183,"{""desk"": ""Student loan"", ""reply"": ""Thank you for contacting Halden Credit regarding your loan payment distribution concerns. Your complaint has been forwarded to our Student Loan desk, and a representative will review the details of your account to provide a response."", ""needs_human"": false}",True,True
+8184943,"{""desk"": ""Student loan"", ""reply"": ""Thank you for contacting Halden Credit regarding your account status. Your complaint has been routed to our Student Loan desk, and a representative will review the documentation provided and respond to you directly."", ""needs_human"": true}",True,True
+8598025,"{
+""desk"": ""Bank and transfers"",
+""reply"": ""Thank you for contacting Halden Credit regarding the issues you have experienced with your recent transfer requests. Your complaint has been forwarded to our Bank and Transfers desk for a thorough review, and a representative will be in touch with you directly."",
+""needs_human"": true
+}",True,True
+8621545,"{""desk"": ""Credit reporting"", ""reply"": ""Thank you for contacting Halden Credit regarding the payment status on your account. Your inquiry has been forwarded to our Credit Reporting desk, and a representative will review your concerns and contact you directly."", ""needs_human"": true}",True,True
+7579603,"{""desk"": ""Bank and transfers"", ""reply"": ""Thank you for contacting Halden Credit regarding your concerns. Your complaint has been forwarded to our Bank and Transfers desk, and a member of our team will review the details provided and respond to you directly."", ""needs_human"": true}",True,True
+7765632,"{""desk"": ""Credit reporting"", ""reply"": ""Thank you for contacting Halden Credit regarding your account concerns. Your complaint has been forwarded to our Credit Reporting desk, and a representative will review the details provided and reach out to you directly."", ""needs_human"": true}",True,True
+8060561,"{""desk"": ""Credit reporting"", ""reply"": ""Thank you for contacting Halden Credit regarding your account information. Your inquiry has been forwarded to our Credit Reporting desk for a thorough review, and a representative will be in touch with you regarding your concerns."", ""needs_human"": true}",True,True
+7688296,"{""desk"": ""Other lending"", ""reply"": ""Thank you for contacting Halden Credit regarding your recent experience with your account settlement. Your complaint has been forwarded to our Other lending desk for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+7947848,"{""desk"": ""Other lending"", ""reply"": ""Thank you for contacting Halden Credit regarding your account refund. Your complaint has been forwarded to our Other lending desk for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+7506005,"{
+""desk"": ""Student loan"",
+""reply"": ""Thank you for contacting Halden Credit regarding your loan status concerns. Your complaint has been routed to our Student Loan desk, where a specialist will review the details provided and reach out to you directly."",
+""needs_human"": true
+}",True,True
+7689942,"{""desk"": ""Student loan"", ""reply"": ""Thank you for contacting Halden Credit regarding your student loan account. Your complaint has been forwarded to our Student Loan desk for a thorough review, and a representative will be in touch with you shortly."", ""needs_human"": true}",True,True
+8513229,"{""desk"": ""Mortgage"", ""reply"": ""Thank you for contacting Halden Credit regarding your mortgage account. Your complaint has been forwarded to our Mortgage Department for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+8313646,"{
+""desk"": ""Vehicle loan"",
+""reply"": ""Thank you for contacting Halden Credit regarding your concerns. Your complaint has been forwarded to our Vehicle Loan department for a thorough review, and a representative will be in touch with you directly to discuss the matter further."",
+""needs_human"": true
+}",True,True
+7492585,"{""desk"": ""Mortgage"", ""reply"": ""Thank you for contacting Halden Credit regarding your mortgage account. Your complaint has been forwarded to our Mortgage Escalations team, who will review the details provided and contact you directly to discuss the matter further."", ""needs_human"": true}",True,True
+7911172,"{""desk"": ""Mortgage"", ""reply"": ""Thank you for contacting Halden Credit regarding your escrow account concerns. Your complaint has been forwarded to our Mortgage desk for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+8019815,"{""desk"": ""Other lending"", ""reply"": ""Thank you for contacting Halden Credit regarding your account concerns. Your message has been forwarded to our Other lending desk, and a representative will review your file and reach out to you directly."", ""needs_human"": true}",True,True
+8067102,"{""desk"": ""Debt collection"", ""reply"": ""Thank you for contacting Halden Credit regarding your account. Your complaint has been forwarded to our Debt Collection desk for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+8251152,"{""desk"": ""Debt collection"", ""reply"": ""Thank you for contacting Halden Credit regarding your recent experience. Your complaint has been forwarded to our Debt Collection desk for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+7941713,"{""desk"": ""Credit reporting"", ""reply"": ""Thank you for contacting Halden Credit regarding your concerns about unauthorized credit activity. Your complaint has been forwarded to our Credit Reporting desk, and a representative will review the details provided and contact you directly."", ""needs_human"": true}",True,True
+8581130,"{""desk"": ""Other lending"", ""reply"": ""Thank you for contacting Halden Credit regarding your concerns about SCRA protections. Your complaint has been forwarded to our Other lending desk for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+8067670,"{
+""desk"": ""Vehicle loan"",
+""reply"": ""Thank you for contacting Halden Credit regarding your vehicle loan account. Your complaint has been forwarded to our Vehicle Loan department for a thorough review, and a representative will be in touch with you once they have assessed the details provided."",
+""needs_human"": true
+}",True,True
+7622388,"{""desk"": ""Debt collection"", ""reply"": ""Thank you for contacting Halden Credit regarding your account concerns. Your complaint has been forwarded to our Debt Collection desk for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+8192221,"{""desk"": ""Credit reporting"", ""reply"": ""Thank you for contacting Halden Credit regarding the entry on your credit report. Your complaint has been forwarded to our Credit Reporting desk, and a member of our team will review the details and respond to you directly."", ""needs_human"": false}",True,True
+8249256,"{""desk"": ""Debt collection"", ""reply"": ""Thank you for contacting Halden Credit regarding your concerns. Your complaint has been routed to our Debt Collection desk, where a specialist will review the details provided and follow up with you directly."", ""needs_human"": true}",True,True
+7651194,"{""desk"": ""Cards"", ""reply"": ""Thank you for contacting Halden Credit regarding your recent dispute. Your complaint has been forwarded to our Cards desk for a thorough review, and a representative will be in touch with you regarding the next steps."", ""needs_human"": true}",True,True
+7526175,"{""desk"": ""Other lending"", ""reply"": ""Thank you for contacting Halden Credit regarding your concerns. Your complaint has been routed to our Other Lending desk, and a representative will review the details provided and respond to you directly."", ""needs_human"": true}",True,True
+8258160,"{""desk"": ""Student loan"", ""reply"": ""Thank you for contacting Halden Credit regarding your student loan deferment concerns. Your complaint has been routed to our Student Loan department, and a representative will review the details of your case and respond to you directly."", ""needs_human"": true}",True,True
+8325788,"{""desk"": ""Bank and transfers"", ""reply"": ""Thank you for contacting Halden Credit regarding your account closure inquiry. Your complaint has been forwarded to our Bank and Transfers desk, and a representative will review your concerns and respond to you directly."", ""needs_human"": false}",True,True
+7719489,"{""desk"": ""Credit reporting"", ""reply"": ""Thank you for contacting Halden Credit regarding your credit report concerns. Your inquiry has been forwarded to our Credit Reporting desk, and a representative will review the details of your file and respond to you directly."", ""needs_human"": true}",True,True
+7706442,"{""desk"": ""Cards"", ""reply"": ""Thank you for contacting Halden Credit regarding your recent experience with unauthorized transactions. Your complaint has been forwarded to our Cards desk, and a representative will review the details of your claim and reach out to you directly."", ""needs_human"": true}",True,True
+8166443,"{""desk"": ""Credit reporting"", ""reply"": ""Thank you for contacting Halden Credit regarding your recent documentation concerns. Your inquiry has been routed to our Credit Reporting desk, and a representative will review the details provided and follow up with you directly."", ""needs_human"": true}",True,True
+8300483,"{
+""desk"": ""Credit reporting"",
+""reply"": ""Thank you for contacting Halden Credit regarding your account history. Your complaint has been forwarded to our Credit Reporting desk, and a representative will review the details of your inquiry and respond to you directly."",
+""needs_human"": true
+}",True,True
+7927019,"{""desk"": ""Vehicle loan"", ""reply"": ""Thank you for contacting Halden Credit regarding your vehicle loan inquiry. Your complaint has been forwarded to our Vehicle Loan department for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+8524430,"{""desk"": ""Other lending"", ""reply"": ""Thank you for contacting Halden Credit regarding your recent experience. Your complaint has been forwarded to our Other lending desk for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+7697219,"{""desk"": ""Bank and transfers"", ""reply"": ""Thank you for contacting Halden Credit regarding your account access issues. Your complaint has been forwarded to our Bank and Transfers desk, and a representative will review your case and reach out to you directly."", ""needs_human"": true}",True,True
+8656345,"{
+""desk"": ""Credit reporting"",
+""reply"": ""Thank you for contacting Halden Credit regarding your account. Your complaint has been routed to our Credit Reporting desk, where a specialist will review the details provided and respond to you directly."",
+""needs_human"": true
+}",True,True
+8041317,"{""desk"": ""Mortgage"", ""reply"": ""Thank you for contacting Halden Credit regarding your mortgage payoff inquiry. Your complaint has been routed to our Mortgage desk for a thorough review, and a representative will be in touch with you directly to discuss the matter."", ""needs_human"": true}",True,True
+8137686,"{""desk"": ""Cards"", ""reply"": ""Thank you for contacting Halden Credit regarding your account. Your complaint has been received and forwarded to our Cards department for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": true}",True,True
+8221345,"{""desk"": ""Debt collection"", ""reply"": ""Thank you for contacting Halden Credit regarding your concerns. Your complaint has been forwarded to our Debt Collection desk for a thorough review, and a representative will be in touch with you directly."", ""needs_human"": false}",True,True
+8112083,"{""desk"": ""Mortgage"", ""reply"": ""Thank you for contacting Halden Credit regarding your mortgage account. Your complaint has been forwarded to our Mortgage Escalations team, who will review the details provided and reach out to you directly."", ""needs_human"": true}",True,True

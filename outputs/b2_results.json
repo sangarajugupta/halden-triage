@@ -1,0 +1,34 @@
+{
+  "stratified": {
+    "name": "c2_baseline",
+    "accuracy": 0.86325,
+    "macro_f1": 0.7285658745542642,
+    "eval40_acc": 0.625,
+    "eval40_f1": 0.5825320512820513
+  },
+  "grouped": {
+    "name": "b2_grouped_baseline",
+    "accuracy": 0.8728060177798039,
+    "macro_f1": 0.7095886251595707,
+    "eval40_acc": 0.6,
+    "eval40_f1": 0.5666035353535354
+  },
+  "stratified_test_rows_sharing_opening_with_train": 940,
+  "top3_pairs": [
+    [
+      200,
+      "Credit reporting",
+      "Debt collection"
+    ],
+    [
+      87,
+      "Credit reporting",
+      "Cards"
+    ],
+    [
+      48,
+      "Cards",
+      "Bank and transfers"
+    ]
+  ]
+}

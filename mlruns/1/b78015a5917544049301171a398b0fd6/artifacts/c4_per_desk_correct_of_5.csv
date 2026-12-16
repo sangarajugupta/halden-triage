@@ -1,0 +1,9 @@
+true,classical_correct,llm_correct
+Credit reporting,5,4
+Debt collection,5,4
+Cards,4,3
+Bank and transfers,4,4
+Mortgage,4,5
+Student loan,5,5
+Vehicle loan,0,2
+Other lending,1,4

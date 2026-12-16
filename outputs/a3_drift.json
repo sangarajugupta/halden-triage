@@ -1,0 +1,31 @@
+{
+  "heldout_train_split_model": {
+    "accuracy": 0.8605,
+    "macro_f1": 0.7442937411833388
+  },
+  "drift_train_split_model": {
+    "accuracy": 0.816,
+    "macro_f1": 0.6979323962822839
+  },
+  "drift_full_sample_model": {
+    "accuracy": 0.8165,
+    "macro_f1": 0.6998287623989197
+  },
+  "length": {
+    "sample_median": 790.0,
+    "drift_median": 965.0,
+    "sample_p99": 4826.019999999997,
+    "drift_p99": 4790.719999999999,
+    "sample_XXXX_share": 0.8495,
+    "drift_XXXX_share": 0.819
+  },
+  "oov_token_share_drift": 0.004871396683094776,
+  "drift_dates": [
+    "2025-11-01",
+    "2025-12-31"
+  ],
+  "sample_dates": [
+    "2023-09-01",
+    "2024-03-31"
+  ]
+}
